@@ -53,6 +53,9 @@ https://www.apolloacademy.com/ai-adoption-rates-starting-to-flatten-out/
 
 https://www.youtube.com/watch?v=1CrjyQvV3nE
 
+### Pour indiquer le niveau d'utilisation des IAGen dans vos supports :
+https://github.com/Mathieu-genAI/genaithics
+
 > Et leurs propres sources : https://docs.google.com/document/d/1CYGva4dGfINo4iK1dZkvEN7k3DfadjqyxKj7YQEr46s/edit?tab=t.0
 https://www.tomsguide.com/computing/ram-prices-are-exploding-heres-why-and-everything-you-need-to-know-about-surviving-ramageddon
 
